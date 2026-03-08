@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Center everything on the page */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5a7d8, #a7c5f5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* The main container */
+.container {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    width: 400px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #ff6b9d;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Input field */
+input {
+    width: 70%;
+    padding: 10px 15px;
+    border: 2px solid #f5a7d8;
+    border-radius: 20px;
+    font-size: 1rem;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Add button */
+button#add {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #ff6b9d, #a78bfa);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+button#add:hover {
+    opacity: 0.85;
+}
+
+/* The task list */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+/* Each task item */
+li {
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    margin: 8px 0;
+    padding: 12px 15px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+    color: #555;
+}
+
+/* Completed task */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+/* Delete button */
+li button {
+    background: #ff6b9d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+    visibility: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Show delete button on hover */
+li:hover button {
+    visibility: visible;
+}
+
+/* Wrapper for input and button */
+.input-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
